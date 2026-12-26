@@ -5,3 +5,4 @@ The voice is computer generated.
 
 - خطباتِ لاہور (`khutbat-e-lahore/`), 28 chapters
 - ٹیلی پیتھی سیکھئے (`telepathy-seekhiye/`), 44 chapters
+- سوانح حیات بابا تاج الدین ناگپوریؒ (`sawaneh-baba-tajuddin-nagpuri/`), 100 chapters
