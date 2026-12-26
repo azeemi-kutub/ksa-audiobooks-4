@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - خطباتِ لاہور (`khutbat-e-lahore/`), 28 chapters
+- ٹیلی پیتھی سیکھئے (`telepathy-seekhiye/`), 44 chapters
