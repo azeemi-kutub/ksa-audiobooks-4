@@ -7,3 +7,4 @@ The voice is computer generated.
 - ٹیلی پیتھی سیکھئے (`telepathy-seekhiye/`), 44 chapters
 - سوانح حیات بابا تاج الدین ناگپوریؒ (`sawaneh-baba-tajuddin-nagpuri/`), 100 chapters
 - موت اور زندگی (`maut-aur-zindagi/`), 20 chapters
+- پیراسائیکالوجی (`parapsychology/`), 40 chapters
