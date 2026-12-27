@@ -19,3 +19,4 @@ The voice is computer generated.
 - سانس کی لہریں (`saans-ki-lehrein/`), 1 chapters
 - نماز اور مراقبہ (`namaz-aur-muraqaba/`), 1 chapters
 - آدم اور انسان (`aadmi-aur-insan/`), 1 chapters
+- احسن الخالقین (`ahsan-ul-khaliqeen/`), 1 chapters
