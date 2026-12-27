@@ -26,3 +26,4 @@ The voice is computer generated.
 - سونا بنانے کا گر (`sona-banane-ka-gur/`), 1 chapters
 - تصوف اور صحابہ کرامؓ (`tasawuf-aur-sahaba-karam/`), 15 chapters
 - ہمارے بچے (جلد اول) (`hamare-bachay-1/`), 4 chapters
+- ہمارے بچے (جلد دوم) (`hamare-bachay-2/`), 11 chapters
