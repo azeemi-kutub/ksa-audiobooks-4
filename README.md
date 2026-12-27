@@ -12,3 +12,4 @@ The voice is computer generated.
 - پیراسائیکالوجی (`parapsychology/`), 40 chapters
 - حضرت ابراہیم علیہ السلام (`hazrat-ibrahim/`), 1 chapters
 - امہات الانبیاء (`ummahat-ul-anbiya/`), 1 chapters
+- اسم اعظم (کتابچہ) (`ism-e-azam-booklet/`), 1 chapters
