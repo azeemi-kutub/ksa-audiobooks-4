@@ -11,3 +11,4 @@ The voice is computer generated.
 - موت اور زندگی (`maut-aur-zindagi/`), 20 chapters
 - پیراسائیکالوجی (`parapsychology/`), 40 chapters
 - حضرت ابراہیم علیہ السلام (`hazrat-ibrahim/`), 1 chapters
+- امہات الانبیاء (`ummahat-ul-anbiya/`), 1 chapters
