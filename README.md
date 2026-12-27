@@ -14,3 +14,4 @@ The voice is computer generated.
 - امہات الانبیاء (`ummahat-ul-anbiya/`), 1 chapters
 - اسم اعظم (کتابچہ) (`ism-e-azam-booklet/`), 1 chapters
 - محبوب بغل میں (کتابچہ) (`mehboob-baghal-mein-booklet/`), 2 chapters
+- روشنی قید نہیں ہوتی (`roshni-qaid-nahin-hoti/`), 3 chapters
