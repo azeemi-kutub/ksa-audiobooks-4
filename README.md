@@ -13,3 +13,4 @@ The voice is computer generated.
 - حضرت ابراہیم علیہ السلام (`hazrat-ibrahim/`), 1 chapters
 - امہات الانبیاء (`ummahat-ul-anbiya/`), 1 chapters
 - اسم اعظم (کتابچہ) (`ism-e-azam-booklet/`), 1 chapters
+- محبوب بغل میں (کتابچہ) (`mehboob-baghal-mein-booklet/`), 2 chapters
