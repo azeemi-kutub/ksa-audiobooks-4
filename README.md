@@ -10,3 +10,4 @@ The voice is computer generated.
 - سوانح حیات بابا تاج الدین ناگپوریؒ (`sawaneh-baba-tajuddin-nagpuri/`), 100 chapters
 - موت اور زندگی (`maut-aur-zindagi/`), 20 chapters
 - پیراسائیکالوجی (`parapsychology/`), 40 chapters
+- حضرت ابراہیم علیہ السلام (`hazrat-ibrahim/`), 1 chapters
