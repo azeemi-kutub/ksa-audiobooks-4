@@ -27,3 +27,4 @@ The voice is computer generated.
 - تصوف اور صحابہ کرامؓ (`tasawuf-aur-sahaba-karam/`), 15 chapters
 - ہمارے بچے (جلد اول) (`hamare-bachay-1/`), 4 chapters
 - ہمارے بچے (جلد دوم) (`hamare-bachay-2/`), 11 chapters
+- زندگی اور ہندسے (`zindagi-aur-hindsay/`), 12 chapters
