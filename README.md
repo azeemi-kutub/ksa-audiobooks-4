@@ -20,3 +20,4 @@ The voice is computer generated.
 - نماز اور مراقبہ (`namaz-aur-muraqaba/`), 1 chapters
 - آدم اور انسان (`aadmi-aur-insan/`), 1 chapters
 - احسن الخالقین (`ahsan-ul-khaliqeen/`), 1 chapters
+- کہکشاں (`kehkashan/`), 2 chapters
