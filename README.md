@@ -24,3 +24,4 @@ The voice is computer generated.
 - علمِ نیرنجات (`ilm-e-neeranjat/`), 8 chapters
 - سلسلہ عظیمیہ (`silsila-azeemia/`), 1 chapters
 - سونا بنانے کا گر (`sona-banane-ka-gur/`), 1 chapters
+- تصوف اور صحابہ کرامؓ (`tasawuf-aur-sahaba-karam/`), 15 chapters
