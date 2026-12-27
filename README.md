@@ -15,3 +15,4 @@ The voice is computer generated.
 - اسم اعظم (کتابچہ) (`ism-e-azam-booklet/`), 1 chapters
 - محبوب بغل میں (کتابچہ) (`mehboob-baghal-mein-booklet/`), 2 chapters
 - روشنی قید نہیں ہوتی (`roshni-qaid-nahin-hoti/`), 3 chapters
+- کن فیکون (`kun-fayakoon/`), 1 chapters
