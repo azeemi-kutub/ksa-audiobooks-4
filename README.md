@@ -5,6 +5,7 @@ The voice is computer generated.
 
 - لوح و قلم (`lauh-o-qalam/`), 44 chapters
 - خطباتِ لاہور (`khutbat-e-lahore/`), 28 chapters
+- خواب اور تعبیر (`khwab-aur-tabeer/`), 62 chapters
 - ٹیلی پیتھی سیکھئے (`telepathy-seekhiye/`), 44 chapters
 - سوانح حیات بابا تاج الدین ناگپوریؒ (`sawaneh-baba-tajuddin-nagpuri/`), 100 chapters
 - موت اور زندگی (`maut-aur-zindagi/`), 20 chapters
