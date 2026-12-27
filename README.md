@@ -21,3 +21,4 @@ The voice is computer generated.
 - آدم اور انسان (`aadmi-aur-insan/`), 1 chapters
 - احسن الخالقین (`ahsan-ul-khaliqeen/`), 1 chapters
 - کہکشاں (`kehkashan/`), 2 chapters
+- علمِ نیرنجات (`ilm-e-neeranjat/`), 8 chapters
