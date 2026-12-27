@@ -3,6 +3,7 @@
 Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the books can be read and heard.
 The voice is computer generated.
 
+- لوح و قلم (`lauh-o-qalam/`), 44 chapters
 - خطباتِ لاہور (`khutbat-e-lahore/`), 28 chapters
 - ٹیلی پیتھی سیکھئے (`telepathy-seekhiye/`), 44 chapters
 - سوانح حیات بابا تاج الدین ناگپوریؒ (`sawaneh-baba-tajuddin-nagpuri/`), 100 chapters
