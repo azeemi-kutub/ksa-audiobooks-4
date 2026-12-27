@@ -23,3 +23,4 @@ The voice is computer generated.
 - کہکشاں (`kehkashan/`), 2 chapters
 - علمِ نیرنجات (`ilm-e-neeranjat/`), 8 chapters
 - سلسلہ عظیمیہ (`silsila-azeemia/`), 1 chapters
+- سونا بنانے کا گر (`sona-banane-ka-gur/`), 1 chapters
