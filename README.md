@@ -18,3 +18,4 @@ The voice is computer generated.
 - کن فیکون (`kun-fayakoon/`), 1 chapters
 - سانس کی لہریں (`saans-ki-lehrein/`), 1 chapters
 - نماز اور مراقبہ (`namaz-aur-muraqaba/`), 1 chapters
+- آدم اور انسان (`aadmi-aur-insan/`), 1 chapters
